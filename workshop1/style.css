@@ -1,0 +1,283 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #243b55;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 35px;
+}
+
+header p {
+  margin-bottom: 15px;
+}
+
+/* Navigation - Flexbox */
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f4c542;
+}
+
+/* Main Content */
+main {
+  width: 85%;
+  margin: 20px auto;
+}
+
+/* Welcome Section */
+.welcome {
+  background-color: #dceaf7;
+  text-align: center;
+  padding: 45px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #243b55;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #41678d;
+}
+
+/* Section Headings */
+section h2 {
+  margin-bottom: 20px;
+  color: #243b55;
+}
+
+/* Courses - CSS Grid */
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.course-card h3 {
+  margin: 10px 0;
+}
+
+.course-card a,
+.resource-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #245b91;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.course-card a:hover,
+.resource-card a:hover {
+  text-decoration: underline;
+}
+
+/* Learning Resources - Flexbox */
+#resources {
+  margin-top: 35px;
+}
+
+.resource-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.resource-card {
+  flex: 1;
+  min-width: 200px;
+  background-color: #e6eef7;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Study Image */
+.study-section {
+  margin-top: 35px;
+}
+
+figure img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+figcaption {
+  text-align: center;
+  font-style: italic;
+  margin-top: 8px;
+  color: #666;
+}
+
+/* Multimedia */
+#media {
+  margin-top: 35px;
+}
+
+.media-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.media-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.media-card h3 {
+  margin-bottom: 10px;
+}
+
+.media-card video {
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.media-card audio {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Sidebar */
+aside {
+  width: 85%;
+  margin: 30px auto;
+  background-color: #e6eef7;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+aside h2,
+aside h3 {
+  color: #243b55;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #243b55;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 768px) {
+  main,
+  aside {
+    width: 92%;
+  }
+
+  .course-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .media-container {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  main,
+  aside {
+    width: 94%;
+  }
+
+  .course-container {
+    grid-template-columns: 1fr;
+  }
+
+  .resource-container {
+    flex-direction: column;
+  }
+
+  .welcome {
+    padding: 30px 15px;
+  }
+
+  .welcome h2 {
+    font-size: 24px;
+  }
+}
